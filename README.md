@@ -4,7 +4,7 @@
 
 Candidatura ao Prémio Arquivo.pt 2026 · Autora: Ingra Barreto
 
-🌐 [cliqueaquiparaperder.pt](https://cliqueaquiparaperder.pt)
+🌐 [https://cliqueaquiparaperder.pt](https://cliqueaquiparaperder.pt)
 
 ---
 
@@ -76,7 +76,7 @@ O script faz 2.600 consultas à [API pública do Arquivo.pt](https://arquivo.pt/
 
 ## Taxonomia
 
-### Classes (5) — ordem alfabética
+### Classes (5) 
 
 | # | Classe | Promessa falsa |
 |---|--------|----------------|
@@ -86,7 +86,7 @@ O script faz 2.600 consultas à [API pública do Arquivo.pt](https://arquivo.pt/
 | 4 | Pescadores | "É quem diz ser. Confirme aqui." |
 | 5 | Príncipes | "Existe uma relação entre nós. Confie em mim." |
 
-### Espécies (9) — ordem alfabética
+### Espécies (9) 
 
 Armadilha de recrutamento · Burla transacional · Charlatanismo · Esquema de investimento · Extorsão · Falso prémio · Malware · Phishing · Vishing
 
