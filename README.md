@@ -12,9 +12,9 @@ Candidatura ao Prémio Arquivo.pt 2026 · Autora: Ingra Barreto
 
 *Clique Aqui Para Perder* recupera os vestígios de um Portugal em transição para o digital, as burlas, os esquemas e as fraudes que circularam na internet portuguesa entre 2000 e 2012, quando ninguém as catalogou. O projeto divide-se em duas componentes:
 
-- **Bestiário** — 100 casos documentados individualmente, com excerto real do Arquivo.pt, classificação taxonómica própria e contexto histórico. Cada caso tem uma identidade narrativa inspirada na tradição dos RPGs (Role-Playing Games) de mesa.
+- **Bestiário**: 100 casos documentados individualmente, com excerto real do Arquivo.pt, classificação taxonómica própria e contexto histórico. Cada caso tem uma identidade narrativa inspirada na tradição dos RPGs (Role-Playing Games) de mesa.
 
-- **Observatório** — painel de dados construído a partir de 23.498 registos em domínios .pt, o universo de páginas portuguesas do corpus bruto de 32.245 registos extraídos da API pública do Arquivo.pt. Permite explorar tendências e ver como a linguagem da fraude evoluiu ao longo de 13 anos.
+- **Observatório**: painel de dados construído a partir de 23.498 registos em domínios .pt, o universo de páginas portuguesas do corpus bruto de 32.245 registos extraídos da API pública do Arquivo.pt. Permite explorar tendências e ver como a linguagem da fraude evoluiu ao longo de 13 anos.
 
 ---
 
@@ -52,9 +52,9 @@ clique-aqui-para-perder/
 | **7** | **Após remoção de duplicados** | **18.638** |
 | 8 | Filtragem (Claude Sonnet 4.6): títulos vazios (−1.134) + excertos < 50 chars (−27) | −1.161 |
 | **9** | **Após filtros de qualidade** | **17.478** |
-| 10 | Balanceamento por keyword — máx. 8 (Claude Sonnet 4.6) | −15.900 |
+| 10 | Balanceamento por keyword; máx. 8 (Claude Sonnet 4.6) | −15.900 |
 | **11** | **Corpus para análise manual** | **1.578** |
-| **12** | **100 casos validados — Bestiário** | **100** |
+| **12** | **100 casos validados: Bestiário** | **100** |
 
 O método detalhado de seleção dos 100 casos, incluindo as três estratégias de validação e a justificação da amostragem intencional, está documentado em [`metodologia_bestiario.md`](metodologia_bestiario.md).
 
